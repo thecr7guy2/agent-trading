@@ -1,274 +1,274 @@
 {
-  "last_updated": "2026-12-18T16:35:00",
+  "last_updated": "2026-12-23T09:00:02",
   "portfolio": {
     "total_invested_eur": 46220.33,
-    "total_value_eur": 52919.56,
-    "unrealized_pnl_eur": 6699.23,
-    "unrealized_pnl_pct": 14.49,
+    "total_value_eur": 53176.8,
+    "unrealized_pnl_eur": 6956.47,
+    "unrealized_pnl_pct": 15.05,
     "positions": [
       {
         "ticker": "SCVL_US_EQ",
         "quantity": 36.677,
         "avg_buy_price": 15.7799,
-        "current_price": 12.44,
+        "current_price": 12.37,
         "invested_eur": 578.76,
-        "current_value_eur": 456.26,
-        "pnl_eur": -122.5,
-        "pnl_pct": -21.17,
-        "days_held": 255
+        "current_value_eur": 453.69,
+        "pnl_eur": -125.07,
+        "pnl_pct": -21.61,
+        "days_held": 260
       },
       {
         "ticker": "PRCT_US_EQ",
         "quantity": 17.407,
         "avg_buy_price": 25.1399,
-        "current_price": 29.68,
+        "current_price": 29.83,
         "invested_eur": 437.61,
-        "current_value_eur": 516.64,
-        "pnl_eur": 79.03,
-        "pnl_pct": 18.06,
-        "days_held": 283
+        "current_value_eur": 519.25,
+        "pnl_eur": 81.64,
+        "pnl_pct": 18.66,
+        "days_held": 288
       },
       {
         "ticker": "CHTR_US_EQ",
         "quantity": 7.628,
         "avg_buy_price": 173.8306,
-        "current_price": 185.27,
+        "current_price": 175.15,
         "invested_eur": 1325.98,
-        "current_value_eur": 1413.24,
-        "pnl_eur": 87.26,
-        "pnl_pct": 6.58,
-        "days_held": 231
+        "current_value_eur": 1336.04,
+        "pnl_eur": 10.06,
+        "pnl_pct": 0.76,
+        "days_held": 236
       },
       {
         "ticker": "MTN_US_EQ",
         "quantity": 6.155,
         "avg_buy_price": 140.7392,
-        "current_price": 127.19,
+        "current_price": 126.01,
         "invested_eur": 866.25,
-        "current_value_eur": 782.85,
-        "pnl_eur": -83.4,
-        "pnl_pct": -9.63,
-        "days_held": 276
+        "current_value_eur": 775.59,
+        "pnl_eur": -90.66,
+        "pnl_pct": -10.47,
+        "days_held": 281
       },
       {
         "ticker": "FMAO_US_EQ",
         "quantity": 16.572,
         "avg_buy_price": 26.6099,
-        "current_price": 30.9,
+        "current_price": 31.03,
         "invested_eur": 440.98,
-        "current_value_eur": 512.07,
-        "pnl_eur": 71.09,
-        "pnl_pct": 16.12,
-        "days_held": 238
+        "current_value_eur": 514.23,
+        "pnl_eur": 73.25,
+        "pnl_pct": 16.61,
+        "days_held": 243
       },
       {
         "ticker": "HBAN_US_EQ",
         "quantity": 26.362,
         "avg_buy_price": 16.7499,
-        "current_price": 13.3,
+        "current_price": 13.33,
         "invested_eur": 441.56,
-        "current_value_eur": 350.61,
-        "pnl_eur": -90.95,
-        "pnl_pct": -20.6,
-        "days_held": 231
+        "current_value_eur": 351.41,
+        "pnl_eur": -90.15,
+        "pnl_pct": -20.42,
+        "days_held": 236
       },
       {
         "ticker": "FTLF_US_EQ",
         "quantity": 61.54,
         "avg_buy_price": 9.7901,
-        "current_price": 6.2,
+        "current_price": 6.67,
         "invested_eur": 602.48,
-        "current_value_eur": 381.55,
-        "pnl_eur": -220.93,
-        "pnl_pct": -36.67,
-        "days_held": 245
+        "current_value_eur": 410.47,
+        "pnl_eur": -192.01,
+        "pnl_pct": -31.87,
+        "days_held": 250
       },
       {
         "ticker": "AVBC_US_EQ",
         "quantity": 14.265,
         "avg_buy_price": 20.8601,
-        "current_price": 20.07,
+        "current_price": 19.66,
         "invested_eur": 297.57,
-        "current_value_eur": 286.3,
-        "pnl_eur": -11.27,
-        "pnl_pct": -3.79,
-        "days_held": 231
+        "current_value_eur": 280.45,
+        "pnl_eur": -17.12,
+        "pnl_pct": -5.75,
+        "days_held": 236
       },
       {
         "ticker": "FSS_US_EQ",
         "quantity": 6.678,
         "avg_buy_price": 108.6268,
-        "current_price": 123.42,
+        "current_price": 123.9,
         "invested_eur": 725.41,
-        "current_value_eur": 824.2,
-        "pnl_eur": 98.79,
-        "pnl_pct": 13.62,
-        "days_held": 283
+        "current_value_eur": 827.4,
+        "pnl_eur": 101.99,
+        "pnl_pct": 14.06,
+        "days_held": 288
       },
       {
         "ticker": "PGC_US_EQ",
         "quantity": 23.873,
         "avg_buy_price": 37.0,
-        "current_price": 37.65,
+        "current_price": 36.97,
         "invested_eur": 883.3,
-        "current_value_eur": 898.82,
-        "pnl_eur": 15.52,
-        "pnl_pct": 1.76,
-        "days_held": 256
+        "current_value_eur": 882.58,
+        "pnl_eur": -0.72,
+        "pnl_pct": -0.08,
+        "days_held": 261
       },
       {
         "ticker": "REXR_US_EQ",
         "quantity": 27.481,
         "avg_buy_price": 36.9099,
-        "current_price": 35.96,
+        "current_price": 36.19,
         "invested_eur": 1014.32,
-        "current_value_eur": 988.22,
-        "pnl_eur": -26.1,
-        "pnl_pct": -2.57,
-        "days_held": 290
+        "current_value_eur": 994.54,
+        "pnl_eur": -19.78,
+        "pnl_pct": -1.95,
+        "days_held": 295
       },
       {
         "ticker": "PICS_US_EQ",
         "quantity": 80.79,
         "avg_buy_price": 10.72,
-        "current_price": 4.93,
+        "current_price": 5.18,
         "invested_eur": 866.07,
-        "current_value_eur": 398.29,
-        "pnl_eur": -467.78,
-        "pnl_pct": -54.01,
-        "days_held": 266
+        "current_value_eur": 418.49,
+        "pnl_eur": -447.58,
+        "pnl_pct": -51.68,
+        "days_held": 271
       },
       {
         "ticker": "PNNT_US_EQ",
         "quantity": 92.07,
         "avg_buy_price": 4.66,
-        "current_price": 2.71,
+        "current_price": 3.01,
         "invested_eur": 429.05,
-        "current_value_eur": 249.51,
-        "pnl_eur": -179.54,
-        "pnl_pct": -41.85,
-        "days_held": 280
+        "current_value_eur": 277.13,
+        "pnl_eur": -151.92,
+        "pnl_pct": -35.41,
+        "days_held": 285
       },
       {
         "ticker": "SSP_US_EQ",
         "quantity": 147.18,
         "avg_buy_price": 3.9,
-        "current_price": 4.06,
+        "current_price": 4.24,
         "invested_eur": 574.0,
-        "current_value_eur": 597.55,
-        "pnl_eur": 23.55,
-        "pnl_pct": 4.1,
-        "days_held": 280
+        "current_value_eur": 624.04,
+        "pnl_eur": 50.04,
+        "pnl_pct": 8.72,
+        "days_held": 285
       },
       {
         "ticker": "PANW_US_EQ",
         "quantity": 2.737,
         "avg_buy_price": 157.9503,
-        "current_price": 495.8,
+        "current_price": 499.58,
         "invested_eur": 432.31,
-        "current_value_eur": 1357.0,
-        "pnl_eur": 924.69,
-        "pnl_pct": 213.9,
-        "days_held": 262
+        "current_value_eur": 1367.35,
+        "pnl_eur": 935.04,
+        "pnl_pct": 216.29,
+        "days_held": 267
       },
       {
         "ticker": "TLS_US_EQ",
         "quantity": 166.46,
         "avg_buy_price": 3.91,
-        "current_price": 11.91,
+        "current_price": 11.88,
         "invested_eur": 650.86,
-        "current_value_eur": 1982.54,
-        "pnl_eur": 1331.68,
-        "pnl_pct": 204.6,
-        "days_held": 297
+        "current_value_eur": 1977.54,
+        "pnl_eur": 1326.68,
+        "pnl_pct": 203.83,
+        "days_held": 302
       },
       {
         "ticker": "PKG_US_EQ",
         "quantity": 1.303,
         "avg_buy_price": 227.6132,
-        "current_price": 231.78,
+        "current_price": 227.71,
         "invested_eur": 296.58,
-        "current_value_eur": 302.01,
-        "pnl_eur": 5.43,
-        "pnl_pct": 1.83,
-        "days_held": 224
+        "current_value_eur": 296.71,
+        "pnl_eur": 0.13,
+        "pnl_pct": 0.04,
+        "days_held": 229
       },
       {
         "ticker": "FUL_US_EQ",
         "quantity": 4.593,
         "avg_buy_price": 64.0801,
-        "current_price": 45.98,
+        "current_price": 46.0,
         "invested_eur": 294.32,
-        "current_value_eur": 211.19,
-        "pnl_eur": -83.13,
-        "pnl_pct": -28.24,
-        "days_held": 252
+        "current_value_eur": 211.28,
+        "pnl_eur": -83.04,
+        "pnl_pct": -28.21,
+        "days_held": 257
       },
       {
         "ticker": "WASH_US_EQ",
         "quantity": 27.152,
         "avg_buy_price": 32.3402,
-        "current_price": 33.18,
+        "current_price": 32.29,
         "invested_eur": 878.1,
-        "current_value_eur": 900.9,
-        "pnl_eur": 22.8,
-        "pnl_pct": 2.6,
-        "days_held": 234
+        "current_value_eur": 876.74,
+        "pnl_eur": -1.36,
+        "pnl_pct": -0.15,
+        "days_held": 239
       },
       {
         "ticker": "BCML_US_EQ",
         "quantity": 9.55,
         "avg_buy_price": 30.8304,
-        "current_price": 27.18,
+        "current_price": 26.58,
         "invested_eur": 294.43,
-        "current_value_eur": 259.57,
-        "pnl_eur": -34.86,
-        "pnl_pct": -11.84,
-        "days_held": 224
+        "current_value_eur": 253.84,
+        "pnl_eur": -40.59,
+        "pnl_pct": -13.79,
+        "days_held": 229
       },
       {
         "ticker": "TTD_US_EQ",
         "quantity": 30.055,
         "avg_buy_price": 28.9499,
-        "current_price": 15.38,
+        "current_price": 15.44,
         "invested_eur": 870.09,
-        "current_value_eur": 462.25,
-        "pnl_eur": -407.84,
-        "pnl_pct": -46.87,
-        "days_held": 287
+        "current_value_eur": 464.05,
+        "pnl_eur": -406.04,
+        "pnl_pct": -46.67,
+        "days_held": 292
       },
       {
         "ticker": "FCNCA_US_EQ",
         "quantity": 0.237,
         "avg_buy_price": 1826.8776,
-        "current_price": 1983.57,
+        "current_price": 1959.0,
         "invested_eur": 432.97,
-        "current_value_eur": 470.11,
-        "pnl_eur": 37.14,
-        "pnl_pct": 8.58,
-        "days_held": 273
+        "current_value_eur": 464.28,
+        "pnl_eur": 31.31,
+        "pnl_pct": 7.23,
+        "days_held": 278
       },
       {
         "ticker": "CNDT_US_EQ",
         "quantity": 193.2,
         "avg_buy_price": 1.53,
-        "current_price": 0.7891,
+        "current_price": 0.7616,
         "invested_eur": 295.6,
-        "current_value_eur": 152.45,
-        "pnl_eur": -143.15,
-        "pnl_pct": -48.43,
-        "days_held": 297
+        "current_value_eur": 147.14,
+        "pnl_eur": -148.46,
+        "pnl_pct": -50.22,
+        "days_held": 302
       },
       {
         "ticker": "UBER_US_EQ",
         "quantity": 13.721,
         "avg_buy_price": 75.3998,
-        "current_price": 60.01,
+        "current_price": 61.35,
         "invested_eur": 1034.56,
-        "current_value_eur": 823.4,
-        "pnl_eur": -211.16,
-        "pnl_pct": -20.41,
-        "days_held": 294
+        "current_value_eur": 841.78,
+        "pnl_eur": -192.78,
+        "pnl_pct": -18.63,
+        "days_held": 299
       },
       {
         "ticker": "OSUR_US_EQ",
@@ -279,711 +279,711 @@
         "current_value_eur": 506.36,
         "pnl_eur": 71.94,
         "pnl_pct": 16.56,
-        "days_held": 269
+        "days_held": 274
       },
       {
         "ticker": "ACGL_US_EQ",
         "quantity": 3.1,
         "avg_buy_price": 94.3903,
-        "current_price": 101.12,
+        "current_price": 102.0,
         "invested_eur": 292.61,
-        "current_value_eur": 313.47,
-        "pnl_eur": 20.86,
-        "pnl_pct": 7.13,
-        "days_held": 227
+        "current_value_eur": 316.2,
+        "pnl_eur": 23.59,
+        "pnl_pct": 8.06,
+        "days_held": 232
       },
       {
         "ticker": "TNXP_US_EQ",
         "quantity": 52.302,
         "avg_buy_price": 16.62,
-        "current_price": 2.54,
+        "current_price": 2.46,
         "invested_eur": 869.26,
-        "current_value_eur": 132.85,
-        "pnl_eur": -736.41,
-        "pnl_pct": -84.72,
-        "days_held": 273
+        "current_value_eur": 128.66,
+        "pnl_eur": -740.6,
+        "pnl_pct": -85.2,
+        "days_held": 278
       },
       {
         "ticker": "HOMB_US_EQ",
         "quantity": 26.848,
         "avg_buy_price": 27.3901,
-        "current_price": 25.55,
+        "current_price": 25.38,
         "invested_eur": 735.37,
-        "current_value_eur": 685.97,
-        "pnl_eur": -49.4,
-        "pnl_pct": -6.72,
-        "days_held": 241
+        "current_value_eur": 681.4,
+        "pnl_eur": -53.97,
+        "pnl_pct": -7.34,
+        "days_held": 246
       },
       {
         "ticker": "TXT_US_EQ",
         "quantity": 4.781,
         "avg_buy_price": 91.849,
-        "current_price": 78.95,
+        "current_price": 81.12,
         "invested_eur": 439.13,
-        "current_value_eur": 377.46,
-        "pnl_eur": -61.67,
-        "pnl_pct": -14.04,
-        "days_held": 227
+        "current_value_eur": 387.83,
+        "pnl_eur": -51.3,
+        "pnl_pct": -11.68,
+        "days_held": 232
       },
       {
         "ticker": "CRH_US_EQ",
         "quantity": 4.143,
         "avg_buy_price": 104.4002,
-        "current_price": 86.47,
+        "current_price": 86.0,
         "invested_eur": 432.53,
-        "current_value_eur": 358.25,
-        "pnl_eur": -74.28,
-        "pnl_pct": -17.17,
-        "days_held": 276
+        "current_value_eur": 356.3,
+        "pnl_eur": -76.23,
+        "pnl_pct": -17.62,
+        "days_held": 281
       },
       {
         "ticker": "VSNTV_US_EQ",
         "quantity": 19.722,
         "avg_buy_price": 36.9602,
-        "current_price": 37.5,
+        "current_price": 41.52,
         "invested_eur": 728.93,
-        "current_value_eur": 739.58,
-        "pnl_eur": 10.65,
-        "pnl_pct": 1.46,
-        "days_held": 283
+        "current_value_eur": 818.86,
+        "pnl_eur": 89.93,
+        "pnl_pct": 12.34,
+        "days_held": 288
       },
       {
         "ticker": "GSBD_US_EQ",
         "quantity": 47.03,
         "avg_buy_price": 9.2301,
-        "current_price": 7.31,
+        "current_price": 7.35,
         "invested_eur": 434.09,
-        "current_value_eur": 343.79,
-        "pnl_eur": -90.3,
-        "pnl_pct": -20.8,
-        "days_held": 255
+        "current_value_eur": 345.67,
+        "pnl_eur": -88.42,
+        "pnl_pct": -20.37,
+        "days_held": 260
       },
       {
         "ticker": "AVEX_US_EQ",
         "quantity": 19.389,
         "avg_buy_price": 30.3301,
-        "current_price": 17.64,
+        "current_price": 20.65,
         "invested_eur": 588.07,
-        "current_value_eur": 342.02,
-        "pnl_eur": -246.05,
-        "pnl_pct": -41.84,
-        "days_held": 238
+        "current_value_eur": 400.38,
+        "pnl_eur": -187.69,
+        "pnl_pct": -31.92,
+        "days_held": 243
       },
       {
         "ticker": "YORW_US_EQ",
         "quantity": 9.84,
         "avg_buy_price": 30.0102,
-        "current_price": 31.4,
+        "current_price": 30.69,
         "invested_eur": 295.3,
-        "current_value_eur": 308.98,
-        "pnl_eur": 13.68,
-        "pnl_pct": 4.63,
-        "days_held": 241
+        "current_value_eur": 301.99,
+        "pnl_eur": 6.69,
+        "pnl_pct": 2.27,
+        "days_held": 246
       },
       {
         "ticker": "ALMR_US_EQ",
         "quantity": 19.817,
         "avg_buy_price": 22.35,
-        "current_price": 33.89,
+        "current_price": 34.98,
         "invested_eur": 442.91,
-        "current_value_eur": 671.6,
-        "pnl_eur": 228.69,
-        "pnl_pct": 51.63,
-        "days_held": 241
+        "current_value_eur": 693.2,
+        "pnl_eur": 250.29,
+        "pnl_pct": 56.51,
+        "days_held": 246
       },
       {
         "ticker": "KREF_US_EQ",
         "quantity": 70.3,
         "avg_buy_price": 6.2501,
-        "current_price": 4.82,
+        "current_price": 4.96,
         "invested_eur": 439.38,
-        "current_value_eur": 338.85,
-        "pnl_eur": -100.53,
-        "pnl_pct": -22.88,
-        "days_held": 234
+        "current_value_eur": 348.69,
+        "pnl_eur": -90.69,
+        "pnl_pct": -20.64,
+        "days_held": 239
       },
       {
         "ticker": "LULU_US_EQ",
         "quantity": 3.796,
         "avg_buy_price": 152.5105,
-        "current_price": 91.36,
+        "current_price": 91.89,
         "invested_eur": 578.93,
-        "current_value_eur": 346.8,
-        "pnl_eur": -232.13,
-        "pnl_pct": -40.1,
-        "days_held": 255
+        "current_value_eur": 348.81,
+        "pnl_eur": -230.12,
+        "pnl_pct": -39.75,
+        "days_held": 260
       },
       {
         "ticker": "VALE_US_EQ",
         "quantity": 27.007,
         "avg_buy_price": 16.0699,
-        "current_price": 9.61,
+        "current_price": 9.71,
         "invested_eur": 434.0,
-        "current_value_eur": 259.54,
-        "pnl_eur": -174.46,
-        "pnl_pct": -40.2,
-        "days_held": 255
+        "current_value_eur": 262.24,
+        "pnl_eur": -171.76,
+        "pnl_pct": -39.58,
+        "days_held": 260
       },
       {
         "ticker": "GIG_US_EQ",
         "quantity": 68.92,
         "avg_buy_price": 4.21,
-        "current_price": 1.74,
+        "current_price": 1.64,
         "invested_eur": 290.15,
-        "current_value_eur": 119.92,
-        "pnl_eur": -170.23,
-        "pnl_pct": -58.67,
-        "days_held": 287
+        "current_value_eur": 113.03,
+        "pnl_eur": -177.12,
+        "pnl_pct": -61.04,
+        "days_held": 292
       },
       {
         "ticker": "BMI_US_EQ",
         "quantity": 9.61,
         "avg_buy_price": 122.1602,
-        "current_price": 157.65,
+        "current_price": 157.23,
         "invested_eur": 1173.96,
-        "current_value_eur": 1515.02,
-        "pnl_eur": 341.06,
-        "pnl_pct": 29.05,
-        "days_held": 238
+        "current_value_eur": 1510.98,
+        "pnl_eur": 337.02,
+        "pnl_pct": 28.71,
+        "days_held": 243
       },
       {
         "ticker": "RBRK_US_EQ",
         "quantity": 8.402,
         "avg_buy_price": 51.7198,
-        "current_price": 127.01,
+        "current_price": 141.79,
         "invested_eur": 434.55,
-        "current_value_eur": 1067.14,
-        "pnl_eur": 632.59,
-        "pnl_pct": 145.57,
-        "days_held": 256
+        "current_value_eur": 1191.32,
+        "pnl_eur": 756.77,
+        "pnl_pct": 174.15,
+        "days_held": 261
       },
       {
         "ticker": "PODD_US_EQ",
         "quantity": 1.791,
         "avg_buy_price": 246.9626,
-        "current_price": 142.84,
+        "current_price": 139.28,
         "invested_eur": 442.31,
-        "current_value_eur": 255.83,
-        "pnl_eur": -186.48,
-        "pnl_pct": -42.16,
-        "days_held": 297
+        "current_value_eur": 249.45,
+        "pnl_eur": -192.86,
+        "pnl_pct": -43.6,
+        "days_held": 302
       },
       {
         "ticker": "WY_US_EQ",
         "quantity": 23.547,
         "avg_buy_price": 25.0299,
-        "current_price": 19.19,
+        "current_price": 18.93,
         "invested_eur": 589.38,
-        "current_value_eur": 451.87,
-        "pnl_eur": -137.51,
-        "pnl_pct": -23.33,
-        "days_held": 297
+        "current_value_eur": 445.74,
+        "pnl_eur": -143.64,
+        "pnl_pct": -24.37,
+        "days_held": 302
       },
       {
         "ticker": "SKWD_US_EQ",
         "quantity": 9.118,
         "avg_buy_price": 47.7396,
-        "current_price": 62.92,
+        "current_price": 63.29,
         "invested_eur": 435.29,
-        "current_value_eur": 573.7,
-        "pnl_eur": 138.41,
-        "pnl_pct": 31.8,
-        "days_held": 290
+        "current_value_eur": 577.08,
+        "pnl_eur": 141.79,
+        "pnl_pct": 32.57,
+        "days_held": 295
       },
       {
         "ticker": "DBDR_US_EQ",
         "quantity": 33.319,
         "avg_buy_price": 17.34,
-        "current_price": 16.87,
+        "current_price": 17.23,
         "invested_eur": 577.75,
-        "current_value_eur": 562.09,
-        "pnl_eur": -15.66,
-        "pnl_pct": -2.71,
-        "days_held": 273
+        "current_value_eur": 574.09,
+        "pnl_eur": -3.66,
+        "pnl_pct": -0.63,
+        "days_held": 278
       },
       {
         "ticker": "LW_US_EQ",
         "quantity": 10.327,
         "avg_buy_price": 42.63,
-        "current_price": 51.98,
+        "current_price": 49.75,
         "invested_eur": 440.24,
-        "current_value_eur": 536.8,
-        "pnl_eur": 96.56,
-        "pnl_pct": 21.93,
-        "days_held": 252
+        "current_value_eur": 513.77,
+        "pnl_eur": 73.53,
+        "pnl_pct": 16.7,
+        "days_held": 257
       },
       {
         "ticker": "CRM_US_EQ",
         "quantity": 2.231,
         "avg_buy_price": 194.1685,
-        "current_price": 158.76,
+        "current_price": 155.87,
         "invested_eur": 433.19,
-        "current_value_eur": 354.19,
-        "pnl_eur": -79.0,
-        "pnl_pct": -18.24,
-        "days_held": 273
+        "current_value_eur": 347.75,
+        "pnl_eur": -85.44,
+        "pnl_pct": -19.72,
+        "days_held": 278
       },
       {
         "ticker": "OSCR_US_EQ",
         "quantity": 49.835,
         "avg_buy_price": 14.72,
-        "current_price": 25.46,
+        "current_price": 26.42,
         "invested_eur": 733.57,
-        "current_value_eur": 1268.8,
-        "pnl_eur": 535.23,
-        "pnl_pct": 72.96,
-        "days_held": 252
+        "current_value_eur": 1316.64,
+        "pnl_eur": 583.07,
+        "pnl_pct": 79.48,
+        "days_held": 257
       },
       {
         "ticker": "CAG_US_EQ",
         "quantity": 59.523,
         "avg_buy_price": 14.9,
-        "current_price": 13.2,
+        "current_price": 12.85,
         "invested_eur": 886.89,
-        "current_value_eur": 785.7,
-        "pnl_eur": -101.19,
-        "pnl_pct": -11.41,
-        "days_held": 245
+        "current_value_eur": 764.87,
+        "pnl_eur": -122.02,
+        "pnl_pct": -13.76,
+        "days_held": 250
       },
       {
         "ticker": "SPGI_US_EQ",
         "quantity": 2.385,
         "avg_buy_price": 430.0,
-        "current_price": 462.67,
+        "current_price": 471.61,
         "invested_eur": 1025.55,
-        "current_value_eur": 1103.47,
-        "pnl_eur": 77.92,
-        "pnl_pct": 7.6,
-        "days_held": 227
+        "current_value_eur": 1124.79,
+        "pnl_eur": 99.24,
+        "pnl_pct": 9.68,
+        "days_held": 232
       },
       {
         "ticker": "OKTA_US_EQ",
         "quantity": 7.441,
         "avg_buy_price": 79.0203,
-        "current_price": 226.22,
+        "current_price": 229.21,
         "invested_eur": 587.99,
-        "current_value_eur": 1683.3,
-        "pnl_eur": 1095.31,
-        "pnl_pct": 186.28,
-        "days_held": 241
+        "current_value_eur": 1705.55,
+        "pnl_eur": 1117.56,
+        "pnl_pct": 190.06,
+        "days_held": 246
       },
       {
         "ticker": "GO_US_EQ",
         "quantity": 85.92,
         "avg_buy_price": 6.75,
-        "current_price": 11.53,
+        "current_price": 11.0,
         "invested_eur": 579.96,
-        "current_value_eur": 990.66,
-        "pnl_eur": 410.7,
-        "pnl_pct": 70.82,
-        "days_held": 269
+        "current_value_eur": 945.12,
+        "pnl_eur": 365.16,
+        "pnl_pct": 62.96,
+        "days_held": 274
       },
       {
         "ticker": "ANIK_US_EQ",
         "quantity": 39.985,
         "avg_buy_price": 14.79,
-        "current_price": 14.69,
+        "current_price": 14.46,
         "invested_eur": 591.38,
-        "current_value_eur": 587.38,
-        "pnl_eur": -4.0,
-        "pnl_pct": -0.68,
-        "days_held": 231
+        "current_value_eur": 578.18,
+        "pnl_eur": -13.2,
+        "pnl_pct": -2.23,
+        "days_held": 236
       },
       {
         "ticker": "IFF_US_EQ",
         "quantity": 10.092,
         "avg_buy_price": 71.4199,
-        "current_price": 80.11,
+        "current_price": 79.14,
         "invested_eur": 720.77,
-        "current_value_eur": 808.47,
-        "pnl_eur": 87.7,
-        "pnl_pct": 12.17,
-        "days_held": 276
+        "current_value_eur": 798.68,
+        "pnl_eur": 77.91,
+        "pnl_pct": 10.81,
+        "days_held": 281
       },
       {
         "ticker": "RPM_US_EQ",
         "quantity": 2.982,
         "avg_buy_price": 97.2099,
-        "current_price": 100.54,
+        "current_price": 100.93,
         "invested_eur": 289.88,
-        "current_value_eur": 299.81,
-        "pnl_eur": 9.93,
-        "pnl_pct": 3.43,
-        "days_held": 269
+        "current_value_eur": 300.97,
+        "pnl_eur": 11.09,
+        "pnl_pct": 3.83,
+        "days_held": 274
       },
       {
         "ticker": "ESEA_US_EQ",
         "quantity": 10.009,
         "avg_buy_price": 75.0005,
-        "current_price": 60.66,
+        "current_price": 62.37,
         "invested_eur": 750.68,
-        "current_value_eur": 607.15,
-        "pnl_eur": -143.53,
-        "pnl_pct": -19.12,
-        "days_held": 245
+        "current_value_eur": 624.26,
+        "pnl_eur": -126.42,
+        "pnl_pct": -16.84,
+        "days_held": 250
       },
       {
         "ticker": "TSLX_US_EQ",
         "quantity": 39.107,
         "avg_buy_price": 18.5601,
-        "current_price": 16.31,
+        "current_price": 16.46,
         "invested_eur": 725.83,
-        "current_value_eur": 637.84,
-        "pnl_eur": -87.99,
-        "pnl_pct": -12.12,
-        "days_held": 287
+        "current_value_eur": 643.7,
+        "pnl_eur": -82.13,
+        "pnl_pct": -11.32,
+        "days_held": 292
       },
       {
         "ticker": "GPK_US_EQ",
         "quantity": 51.952,
         "avg_buy_price": 11.1699,
-        "current_price": 10.08,
+        "current_price": 10.0,
         "invested_eur": 580.3,
-        "current_value_eur": 523.68,
-        "pnl_eur": -56.62,
-        "pnl_pct": -9.76,
-        "days_held": 287
+        "current_value_eur": 519.52,
+        "pnl_eur": -60.78,
+        "pnl_pct": -10.47,
+        "days_held": 292
       },
       {
         "ticker": "LGIH_US_EQ",
         "quantity": 14.872,
         "avg_buy_price": 38.7998,
-        "current_price": 34.53,
+        "current_price": 33.49,
         "invested_eur": 577.03,
-        "current_value_eur": 513.53,
-        "pnl_eur": -63.5,
-        "pnl_pct": -11.0,
-        "days_held": 266
+        "current_value_eur": 498.06,
+        "pnl_eur": -78.97,
+        "pnl_pct": -13.69,
+        "days_held": 271
       },
       {
         "ticker": "SON_US_EQ",
         "quantity": 5.849,
         "avg_buy_price": 50.0804,
-        "current_price": 44.0,
+        "current_price": 43.8,
         "invested_eur": 292.92,
-        "current_value_eur": 257.36,
-        "pnl_eur": -35.56,
-        "pnl_pct": -12.14,
-        "days_held": 234
+        "current_value_eur": 256.19,
+        "pnl_eur": -36.73,
+        "pnl_pct": -12.54,
+        "days_held": 239
       },
       {
         "ticker": "NKE_US_EQ",
         "quantity": 36.63,
         "avg_buy_price": 44.0191,
-        "current_price": 32.76,
+        "current_price": 32.58,
         "invested_eur": 1612.42,
-        "current_value_eur": 1200.0,
-        "pnl_eur": -412.42,
-        "pnl_pct": -25.58,
-        "days_held": 252
+        "current_value_eur": 1193.41,
+        "pnl_eur": -419.01,
+        "pnl_pct": -25.99,
+        "days_held": 257
       },
       {
         "ticker": "HRI_US_EQ",
         "quantity": 5.347,
         "avg_buy_price": 135.6592,
-        "current_price": 146.34,
+        "current_price": 146.43,
         "invested_eur": 725.37,
-        "current_value_eur": 782.48,
-        "pnl_eur": 57.11,
-        "pnl_pct": 7.87,
-        "days_held": 290
+        "current_value_eur": 782.96,
+        "pnl_eur": 57.59,
+        "pnl_pct": 7.94,
+        "days_held": 295
       },
       {
         "ticker": "TENB_US_EQ",
         "quantity": 33.92,
         "avg_buy_price": 21.7199,
-        "current_price": 57.97,
+        "current_price": 55.45,
         "invested_eur": 736.74,
-        "current_value_eur": 1966.34,
-        "pnl_eur": 1229.6,
-        "pnl_pct": 166.9,
-        "days_held": 224
+        "current_value_eur": 1880.86,
+        "pnl_eur": 1144.12,
+        "pnl_pct": 155.29,
+        "days_held": 229
       },
       {
         "ticker": "IBP_US_EQ",
         "quantity": 1.072,
         "avg_buy_price": 269.9067,
-        "current_price": 213.05,
+        "current_price": 201.37,
         "invested_eur": 289.34,
-        "current_value_eur": 228.39,
-        "pnl_eur": -60.95,
-        "pnl_pct": -21.07,
-        "days_held": 256
+        "current_value_eur": 215.87,
+        "pnl_eur": -73.47,
+        "pnl_pct": -25.39,
+        "days_held": 261
       },
       {
         "ticker": "FOX_US_EQ",
         "quantity": 8.149,
         "avg_buy_price": 53.0703,
-        "current_price": 61.98,
+        "current_price": 65.38,
         "invested_eur": 432.47,
-        "current_value_eur": 505.08,
-        "pnl_eur": 72.61,
-        "pnl_pct": 16.79,
-        "days_held": 276
+        "current_value_eur": 532.78,
+        "pnl_eur": 100.31,
+        "pnl_pct": 23.19,
+        "days_held": 281
       },
       {
         "ticker": "LPCN_US_EQ",
         "quantity": 168.7,
         "avg_buy_price": 2.09,
-        "current_price": 1.59,
+        "current_price": 1.48,
         "invested_eur": 352.58,
-        "current_value_eur": 268.23,
-        "pnl_eur": -84.35,
-        "pnl_pct": -23.92,
-        "days_held": 256
+        "current_value_eur": 249.68,
+        "pnl_eur": -102.9,
+        "pnl_pct": -29.18,
+        "days_held": 261
       },
       {
         "ticker": "OPCH_US_EQ",
         "quantity": 33.698,
         "avg_buy_price": 21.72,
-        "current_price": 31.45,
+        "current_price": 31.47,
         "invested_eur": 731.92,
-        "current_value_eur": 1059.8,
-        "pnl_eur": 327.88,
-        "pnl_pct": 44.8,
-        "days_held": 227
+        "current_value_eur": 1060.48,
+        "pnl_eur": 328.56,
+        "pnl_pct": 44.89,
+        "days_held": 232
       },
       {
         "ticker": "TTAM_US_EQ",
         "quantity": 49.154,
         "avg_buy_price": 14.7699,
-        "current_price": 9.9,
+        "current_price": 9.8,
         "invested_eur": 726.0,
-        "current_value_eur": 486.62,
-        "pnl_eur": -239.38,
-        "pnl_pct": -32.97,
-        "days_held": 269
+        "current_value_eur": 481.71,
+        "pnl_eur": -244.29,
+        "pnl_pct": -33.65,
+        "days_held": 274
       },
       {
         "ticker": "BORR_US_EQ",
         "quantity": 71.38,
         "avg_buy_price": 6.06,
-        "current_price": 4.75,
+        "current_price": 5.18,
         "invested_eur": 432.56,
-        "current_value_eur": 339.05,
-        "pnl_eur": -93.51,
-        "pnl_pct": -21.62,
-        "days_held": 266
+        "current_value_eur": 369.75,
+        "pnl_eur": -62.81,
+        "pnl_pct": -14.52,
+        "days_held": 271
       },
       {
         "ticker": "AURC_US_EQ",
         "quantity": 31.672,
         "avg_buy_price": 32.4343,
-        "current_price": 10.13,
+        "current_price": 11.19,
         "invested_eur": 1027.26,
-        "current_value_eur": 320.84,
-        "pnl_eur": -706.42,
-        "pnl_pct": -68.77,
-        "days_held": 266
+        "current_value_eur": 354.41,
+        "pnl_eur": -672.85,
+        "pnl_pct": -65.5,
+        "days_held": 271
       },
       {
         "ticker": "HOG_US_EQ",
         "quantity": 53.483,
         "avg_buy_price": 19.0601,
-        "current_price": 29.48,
+        "current_price": 29.95,
         "invested_eur": 1019.39,
-        "current_value_eur": 1576.68,
-        "pnl_eur": 557.29,
-        "pnl_pct": 54.67,
-        "days_held": 283
+        "current_value_eur": 1601.82,
+        "pnl_eur": 582.43,
+        "pnl_pct": 57.14,
+        "days_held": 288
       },
       {
         "ticker": "HMH_US_EQ",
         "quantity": 48.45,
         "avg_buy_price": 18.0,
-        "current_price": 12.57,
+        "current_price": 13.21,
         "invested_eur": 872.1,
-        "current_value_eur": 609.02,
-        "pnl_eur": -263.08,
-        "pnl_pct": -30.17,
-        "days_held": 255
+        "current_value_eur": 640.02,
+        "pnl_eur": -232.08,
+        "pnl_pct": -26.61,
+        "days_held": 260
       },
       {
         "ticker": "FND_US_EQ",
         "quantity": 9.004,
         "avg_buy_price": 48.7905,
-        "current_price": 44.71,
+        "current_price": 43.07,
         "invested_eur": 439.31,
-        "current_value_eur": 402.57,
-        "pnl_eur": -36.74,
-        "pnl_pct": -8.36,
-        "days_held": 227
+        "current_value_eur": 387.8,
+        "pnl_eur": -51.51,
+        "pnl_pct": -11.73,
+        "days_held": 232
       },
       {
         "ticker": "CLH_US_EQ",
         "quantity": 1.495,
         "avg_buy_price": 287.1706,
-        "current_price": 287.59,
+        "current_price": 285.85,
         "invested_eur": 429.32,
-        "current_value_eur": 429.95,
-        "pnl_eur": 0.63,
-        "pnl_pct": 0.15,
-        "days_held": 280
+        "current_value_eur": 427.35,
+        "pnl_eur": -1.97,
+        "pnl_pct": -0.46,
+        "days_held": 285
       },
       {
         "ticker": "HTGC_US_EQ",
         "quantity": 39.786,
         "avg_buy_price": 14.49,
-        "current_price": 15.49,
+        "current_price": 15.84,
         "invested_eur": 576.5,
-        "current_value_eur": 616.29,
-        "pnl_eur": 39.79,
-        "pnl_pct": 6.9,
-        "days_held": 262
+        "current_value_eur": 630.21,
+        "pnl_eur": 53.71,
+        "pnl_pct": 9.32,
+        "days_held": 267
       },
       {
         "ticker": "ARXS_US_EQ",
         "quantity": 23.086,
         "avg_buy_price": 38.4099,
-        "current_price": 54.56,
+        "current_price": 55.65,
         "invested_eur": 886.73,
-        "current_value_eur": 1259.57,
-        "pnl_eur": 372.84,
-        "pnl_pct": 42.05,
-        "days_held": 241
+        "current_value_eur": 1284.74,
+        "pnl_eur": 398.01,
+        "pnl_pct": 44.89,
+        "days_held": 246
       },
       {
         "ticker": "AVTR_US_EQ",
         "quantity": 81.21,
         "avg_buy_price": 9.0699,
-        "current_price": 13.81,
+        "current_price": 13.86,
         "invested_eur": 736.57,
-        "current_value_eur": 1121.51,
-        "pnl_eur": 384.94,
-        "pnl_pct": 52.26,
-        "days_held": 297
+        "current_value_eur": 1125.57,
+        "pnl_eur": 389.0,
+        "pnl_pct": 52.81,
+        "days_held": 302
       },
       {
         "ticker": "VNO_US_EQ",
         "quantity": 15.556,
         "avg_buy_price": 28.5099,
-        "current_price": 37.32,
+        "current_price": 37.28,
         "invested_eur": 443.5,
-        "current_value_eur": 580.55,
-        "pnl_eur": 137.05,
-        "pnl_pct": 30.9,
-        "days_held": 294
+        "current_value_eur": 579.93,
+        "pnl_eur": 136.43,
+        "pnl_pct": 30.76,
+        "days_held": 299
       },
       {
         "ticker": "INSE_US_EQ",
         "quantity": 83.18,
         "avg_buy_price": 6.95,
-        "current_price": 3.41,
+        "current_price": 3.4,
         "invested_eur": 578.1,
-        "current_value_eur": 283.64,
-        "pnl_eur": -294.46,
-        "pnl_pct": -50.94,
-        "days_held": 262
+        "current_value_eur": 282.81,
+        "pnl_eur": -295.29,
+        "pnl_pct": -51.08,
+        "days_held": 267
       },
       {
         "ticker": "ASGN_US_EQ",
         "quantity": 25.834,
         "avg_buy_price": 22.7499,
-        "current_price": 39.14,
+        "current_price": 36.9,
         "invested_eur": 587.72,
-        "current_value_eur": 1011.14,
-        "pnl_eur": 423.42,
-        "pnl_pct": 72.04,
-        "days_held": 234
+        "current_value_eur": 953.27,
+        "pnl_eur": 365.55,
+        "pnl_pct": 62.2,
+        "days_held": 239
       },
       {
         "ticker": "POOL_US_EQ",
         "quantity": 1.326,
         "avg_buy_price": 218.6425,
-        "current_price": 203.38,
+        "current_price": 197.45,
         "invested_eur": 289.92,
-        "current_value_eur": 269.68,
-        "pnl_eur": -20.24,
-        "pnl_pct": -6.98,
-        "days_held": 290
+        "current_value_eur": 261.82,
+        "pnl_eur": -28.1,
+        "pnl_pct": -9.69,
+        "days_held": 295
       },
       {
         "ticker": "ROCK_US_EQ",
         "quantity": 24.354,
         "avg_buy_price": 41.2199,
-        "current_price": 25.21,
+        "current_price": 24.65,
         "invested_eur": 1003.87,
-        "current_value_eur": 613.96,
-        "pnl_eur": -389.91,
-        "pnl_pct": -38.84,
-        "days_held": 280
+        "current_value_eur": 600.33,
+        "pnl_eur": -403.54,
+        "pnl_pct": -40.2,
+        "days_held": 285
       },
       {
         "ticker": "ABT_US_EQ",
         "quantity": 7.789,
         "avg_buy_price": 93.9504,
-        "current_price": 105.11,
+        "current_price": 105.8,
         "invested_eur": 731.78,
-        "current_value_eur": 818.7,
-        "pnl_eur": 86.92,
-        "pnl_pct": 11.88,
-        "days_held": 234
+        "current_value_eur": 824.08,
+        "pnl_eur": 92.3,
+        "pnl_pct": 12.61,
+        "days_held": 239
       },
       {
         "ticker": "AMRZ_US_EQ",
         "quantity": 7.813,
         "avg_buy_price": 54.9802,
-        "current_price": 43.16,
+        "current_price": 45.33,
         "invested_eur": 429.56,
-        "current_value_eur": 337.21,
-        "pnl_eur": -92.35,
-        "pnl_pct": -21.5,
-        "days_held": 280
+        "current_value_eur": 354.16,
+        "pnl_eur": -75.4,
+        "pnl_pct": -17.55,
+        "days_held": 285
       },
       {
         "ticker": "ALT_US_EQ",
         "quantity": 172.54,
         "avg_buy_price": 3.34,
-        "current_price": 1.3,
+        "current_price": 1.47,
         "invested_eur": 576.28,
-        "current_value_eur": 224.3,
-        "pnl_eur": -351.98,
-        "pnl_pct": -61.08,
-        "days_held": 256
+        "current_value_eur": 253.63,
+        "pnl_eur": -322.65,
+        "pnl_pct": -55.99,
+        "days_held": 261
       },
       {
         "ticker": "VERX_US_EQ",
         "quantity": 51.584,
         "avg_buy_price": 14.37,
-        "current_price": 17.54,
+        "current_price": 17.24,
         "invested_eur": 741.26,
-        "current_value_eur": 904.78,
-        "pnl_eur": 163.52,
-        "pnl_pct": 22.06,
-        "days_held": 294
+        "current_value_eur": 889.31,
+        "pnl_eur": 148.05,
+        "pnl_pct": 19.97,
+        "days_held": 299
       },
       {
         "ticker": "TSM_US_EQ",
         "quantity": 0.884,
         "avg_buy_price": 326.0973,
-        "current_price": 353.59,
+        "current_price": 340.11,
         "invested_eur": 288.27,
-        "current_value_eur": 312.57,
-        "pnl_eur": 24.3,
-        "pnl_pct": 8.43,
-        "days_held": 262
+        "current_value_eur": 300.66,
+        "pnl_eur": 12.39,
+        "pnl_pct": 4.3,
+        "days_held": 267
       },
       {
         "ticker": "LRN_US_EQ",
         "quantity": 5.151,
         "avg_buy_price": 84.4205,
-        "current_price": 84.98,
+        "current_price": 82.04,
         "invested_eur": 434.85,
-        "current_value_eur": 437.73,
-        "pnl_eur": 2.88,
-        "pnl_pct": 0.66,
-        "days_held": 290
+        "current_value_eur": 422.59,
+        "pnl_eur": -12.26,
+        "pnl_pct": -2.82,
+        "days_held": 295
       },
       {
         "ticker": "SXC_US_EQ",
         "quantity": 77.36,
         "avg_buy_price": 5.73,
-        "current_price": 10.01,
+        "current_price": 10.66,
         "invested_eur": 443.27,
-        "current_value_eur": 774.37,
-        "pnl_eur": 331.1,
-        "pnl_pct": 74.69,
-        "days_held": 294
+        "current_value_eur": 824.66,
+        "pnl_eur": 381.39,
+        "pnl_pct": 86.04,
+        "days_held": 299
       }
     ]
   },
@@ -2041,12 +2041,6 @@
   ],
   "portfolio_history": [
     {
-      "date": "2026-07-16",
-      "total_invested_eur": 46220.33,
-      "total_value_eur": 50146.62,
-      "unrealized_pnl_eur": 3926.29
-    },
-    {
       "date": "2026-07-17",
       "total_invested_eur": 46220.33,
       "total_value_eur": 50161.89,
@@ -2459,15 +2453,15 @@
       "total_invested_eur": 46220.33,
       "total_value_eur": 52919.56,
       "unrealized_pnl_eur": 6699.23
+    },
+    {
+      "date": "2026-12-23",
+      "total_invested_eur": 46220.33,
+      "total_value_eur": 53176.8,
+      "unrealized_pnl_eur": 6956.47
     }
   ],
   "sp100_history": [
-    {
-      "date": "2026-07-16",
-      "sp100_invested_eur": 44000.0,
-      "sp100_value_eur": 48630.5,
-      "sp100_pnl_pct": 10.52
-    },
     {
       "date": "2026-07-17",
       "sp100_invested_eur": 44000.0,
@@ -2879,8 +2873,14 @@
     {
       "date": "2026-12-18",
       "sp100_invested_eur": 44000.0,
-      "sp100_value_eur": 46524.88,
-      "sp100_pnl_pct": 5.74
+      "sp100_value_eur": 46717.59,
+      "sp100_pnl_pct": 6.18
+    },
+    {
+      "date": "2026-12-23",
+      "sp100_invested_eur": 44000.0,
+      "sp100_value_eur": 47092.79,
+      "sp100_pnl_pct": 7.03
     }
   ]
 }
